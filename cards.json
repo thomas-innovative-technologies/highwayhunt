@@ -1,0 +1,200 @@
+{
+  "format": 1,
+  "cards": [
+    {
+      "id": "test-sponsor",
+      "title": "Test Sponsor Road Trip",
+      "subtitle": "A test card for App Review. Hidden from the list.",
+      "start": "2026-12-01",
+      "end": "2027-12-31",
+      "look": "usa",
+      "sponsored": true,
+      "sponsor": "Test Sponsor",
+      "logo": "test-sponsor-logo.png",
+      "hidden": true,
+      "items": [
+        {
+          "name": "Diner",
+          "icon": "🍽️",
+          "rarity": "common",
+          "hint": "A roadside diner with a big sign."
+        },
+        {
+          "name": "Water tower",
+          "icon": "🗼",
+          "rarity": "common",
+          "hint": "A town's name painted on a water tower."
+        },
+        {
+          "name": "Billboard",
+          "icon": "🪧",
+          "rarity": "common",
+          "hint": "Any big roadside billboard."
+        },
+        {
+          "name": "Rest stop",
+          "icon": "🅿️",
+          "rarity": "common",
+          "hint": "A rest area sign or the stop itself."
+        },
+        {
+          "name": "Gas station",
+          "icon": "⛽",
+          "rarity": "common",
+          "hint": "Pumps and a price sign."
+        },
+        {
+          "name": "Bridge",
+          "icon": "🌉",
+          "rarity": "common",
+          "hint": "Drive over or under one."
+        },
+        {
+          "name": "Barn",
+          "icon": "🏚️",
+          "rarity": "common",
+          "hint": "Red, white or falling down: any barn."
+        },
+        {
+          "name": "Cow",
+          "icon": "🐄",
+          "rarity": "common",
+          "hint": "In a field by the road."
+        },
+        {
+          "name": "Horse",
+          "icon": "🐎",
+          "rarity": "common",
+          "hint": "In a field or a trailer."
+        },
+        {
+          "name": "Motorcycle",
+          "icon": "🏍️",
+          "rarity": "common",
+          "hint": "Any motorcycle on the road."
+        },
+        {
+          "name": "Bus",
+          "icon": "🚌",
+          "rarity": "common",
+          "hint": "A school bus, tour bus or city bus."
+        },
+        {
+          "name": "Bicycle",
+          "icon": "🚲",
+          "rarity": "common",
+          "hint": "Being ridden, or on a car rack."
+        },
+        {
+          "name": "Flag",
+          "icon": "🚩",
+          "rarity": "common",
+          "hint": "Any flag flying."
+        },
+        {
+          "name": "Lake",
+          "icon": "🏞️",
+          "rarity": "common",
+          "hint": "Water you can see from the road."
+        },
+        {
+          "name": "Tractor",
+          "icon": "🚜",
+          "rarity": "uncommon",
+          "hint": "In a field or on the road."
+        },
+        {
+          "name": "Fire truck",
+          "icon": "🚒",
+          "rarity": "uncommon",
+          "hint": "Parked or on a call."
+        },
+        {
+          "name": "Train",
+          "icon": "🚆",
+          "rarity": "uncommon",
+          "hint": "Moving or waiting at a crossing."
+        },
+        {
+          "name": "Tunnel",
+          "icon": "🚇",
+          "rarity": "uncommon",
+          "hint": "Drive through one."
+        },
+        {
+          "name": "Windmill",
+          "icon": "🌬️",
+          "rarity": "uncommon",
+          "hint": "Old farm windmill or a wind turbine."
+        },
+        {
+          "name": "Fruit stand",
+          "icon": "🍑",
+          "rarity": "uncommon",
+          "hint": "A roadside stand selling fruit."
+        },
+        {
+          "name": "Camper van",
+          "icon": "🚐",
+          "rarity": "uncommon",
+          "hint": "A camper or RV on the road."
+        },
+        {
+          "name": "Kayak on a car",
+          "icon": "🛶",
+          "rarity": "uncommon",
+          "hint": "A boat strapped to a roof."
+        },
+        {
+          "name": "Airplane",
+          "icon": "✈️",
+          "rarity": "uncommon",
+          "hint": "Flying overhead."
+        },
+        {
+          "name": "Mountain",
+          "icon": "⛰️",
+          "rarity": "uncommon",
+          "hint": "A real mountain on the horizon."
+        },
+        {
+          "name": "Hot air balloon",
+          "icon": "🎈",
+          "rarity": "rare",
+          "hint": "Up in the sky."
+        },
+        {
+          "name": "Rainbow",
+          "icon": "🌈",
+          "rarity": "rare",
+          "hint": "After the rain."
+        },
+        {
+          "name": "Lighthouse",
+          "icon": "🗼",
+          "rarity": "rare",
+          "hint": "On the coast."
+        },
+        {
+          "name": "Ferris wheel",
+          "icon": "🎡",
+          "rarity": "rare",
+          "hint": "At a fair or a pier."
+        },
+        {
+          "name": "Classic car",
+          "icon": "🚘",
+          "rarity": "rare",
+          "hint": "An old car someone loves."
+        },
+        {
+          "name": "Sunset over water",
+          "icon": "🌅",
+          "rarity": "rare",
+          "hint": "Worth pulling over for (the driver keeps driving)."
+        }
+      ]
+    }
+  ],
+  "pulled": []
+}
